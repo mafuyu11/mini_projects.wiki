@@ -1,8 +1,7 @@
 - 이 내용의 코드는 IE11, Chrome 에서 진행 하였다.
 - audio 프로퍼티와 이벤트, sessionStorage 기반으로 진행.
 
-`
-<audio autoplay="autoplay" controls="controls" controlslist="nodownload" onended="return play_next(this);">
+`<audio autoplay="autoplay" controls="controls" controlslist="nodownload" onended="return play_next(this);">`
      <source src="/data/01.mp3" type="audio/mpeg">
  </audio>
 <script>
@@ -45,4 +44,4 @@
                         obj.play();
                     }
                 </script>
-`
+
